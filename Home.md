@@ -10,6 +10,12 @@ To Opt In: ;chat ::Dreaven add 101
 
 To Opt Out: ;chat ::Dreaven remove 101
 
+To see which spells/armor option/games you are currently Opted In and Out of you can send Dreaven the following message via LNet or ESP:
+
+;chat ::Dreaven list
+
+think to Dreaven List
+
 ----
 
 If you Opt IN for a spell that means you will receive that spell while the spells are flying.
@@ -66,3 +72,9 @@ Bless (304) (If you Opt In you must have your weapon in your right hand while th
 Minor Elemental Edge (902) (If you Opt In you must have your weapon in your right hand while the spells are flying to receive the Minor Elemental Edge.)
 
 ----
+
+The following spells can't be Opted In or Opted Out of, you will always receive them unless you keep your group closed:
+
+Natural Colors (601)
+
+Mass Blur (911)
