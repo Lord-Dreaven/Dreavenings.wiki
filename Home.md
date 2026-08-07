@@ -1,10 +1,7 @@
 **Opting in and out of spells**
 -
-You can Opt In or Opt Out of any spell by sending a private LNet message to Dreaven. You can send this message at anytime but be sure Dreaven is logged in when you send the message.
 
-At this time an LNet message is the only option, when I am feeling less lazy I will make it so you can send a private ESP message to Dreaven or whisper him directly.
-
-I will use 101 as an example to explain how to Opt In and Opt Out of spells:
+I will use 101 as an example on how to Opt In and Opt Out of spells:
 
 To Opt In: ;chat ::Dreaven add 101
 
@@ -15,6 +12,8 @@ To see which spells/armor option/games you are currently Opted In and Out of you
 ;chat ::Dreaven list
 
 think to Dreaven List
+
+You only need to Opt In/Opt Out of spells once, your preferences will be saved forever and ever. You can feel free to change your options whenever you want though.
 
 ----
 
