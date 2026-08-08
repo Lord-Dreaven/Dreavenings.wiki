@@ -4,17 +4,15 @@
 Commands:
 101 as an example on how to Opt In and Opt Out of spells:
 
-;chat ::Dreaven add 101
+whisper Dreaven add 101
 
-;chat ::Dreaven remove 101
+whisper Dreaven remove 101
 
 To see which spells you are currently Opted In and Out of:
 
-;chat on Dreavening list
+whisper Dreaven remove list
 
-think on Dreavening List
-
-You only need to Opt In/Opt Out of spells once, your preferences will be saved forever and ever. You can feel free to change your options whenever you want though.
+Settings are saved until you change them.
 
 ----
 
