@@ -4,9 +4,9 @@
 Commands:
 101 as an example on how to Opt In and Opt Out of spells:
 
-Opt In: ;chat ::Dreaven add 101
+;chat ::Dreaven add 101
 
-Opt Out: ;chat ::Dreaven remove 101
+;chat ::Dreaven remove 101
 
 To see which spells you are currently Opted In and Out of:
 
