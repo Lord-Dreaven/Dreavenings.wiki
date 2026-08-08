@@ -1,13 +1,14 @@
 **Opting in and out of spells**
 -
 
-I will use 101 as an example on how to Opt In and Opt Out of spells:
+Commands:
+101 as an example on how to Opt In and Opt Out of spells:
 
-To Opt In: ;chat ::Dreaven add 101
+Opt In: ;chat ::Dreaven add 101
 
-To Opt Out: ;chat ::Dreaven remove 101
+Opt Out: ;chat ::Dreaven remove 101
 
-To see which spells/armor option/games you are currently Opted In and Out of you can send the word "list" on the Dreavening channel on either LNet or ESP Net:
+To see which spells you are currently Opted In and Out of:
 
 ;chat on Dreavening list
 
