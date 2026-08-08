@@ -7,11 +7,11 @@ To Opt In: ;chat ::Dreaven add 101
 
 To Opt Out: ;chat ::Dreaven remove 101
 
-To see which spells/armor option/games you are currently Opted In and Out of you can send Dreaven the following message via LNet or ESP:
+To see which spells/armor option/games you are currently Opted In and Out of you can send the word "list" on the Dreavening channel on either LNet or ESP Net:
 
-;chat ::Dreaven list
+;chat on Dreavening list
 
-think to Dreaven List
+think on Dreavening List
 
 You only need to Opt In/Opt Out of spells once, your preferences will be saved forever and ever. You can feel free to change your options whenever you want though.
 
