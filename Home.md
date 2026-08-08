@@ -75,6 +75,8 @@ Minor Elemental Edge (902) (If you Opt In you must have your weapon in your righ
 
 The following spells can't be Opted In or Opted Out of, you will always receive them unless you keep your group closed:
 
+Mass Elemental Defense (419)
+
 Natural Colors (601)
 
 Mass Blur (911)
