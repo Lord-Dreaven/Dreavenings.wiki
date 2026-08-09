@@ -10,7 +10,7 @@ whisper Dreaven remove 101
 
 To see which spells you are currently Opted In and Out of:
 
-whisper Dreaven remove list
+whisper Dreaven list
 
 Settings are saved until you change them.
 
