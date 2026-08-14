@@ -6,7 +6,7 @@ You can only have one type of protection applied to your armor at a time.
 
 Iteno does NOT remove old fittings. You must find another warrior to take your old fittings off or wait until they fall off via taking damage. He also only applies fittings to torso armor.
 
-Here is how to receive the type of protection you want for your type of armor. Be sure to read this carefully because Iteno doesn't give refunds.
+Here is how to receive the type of protection you want for your type of armor. Be sure to read this carefully because Iteno doesn't give refunds. Also be sure your armor doesn't already have fittings because new ones won't work. Again, no refunds.
 
 You need to GIVE Iteno the listed amount of SILVER (NO NOTES) while at the table and BEFORE the spells start flying. Iteno will adjust your armor WHILE the spells are flying, so make sure you are wearing your armor.
 
