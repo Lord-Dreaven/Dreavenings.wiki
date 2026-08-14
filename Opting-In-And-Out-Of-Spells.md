@@ -1,6 +1,3 @@
-**Opting in and out of spells**
--
-
 Commands:
 101 as an example on how to Opt In and Opt Out of spells:
 
