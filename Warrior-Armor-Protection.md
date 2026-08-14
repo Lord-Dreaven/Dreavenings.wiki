@@ -1,6 +1,6 @@
 Iteno provides Warrior Armor Protection at Dreavenings.
 
-His service provides up to 50% damage resistance for Crush, Puncture, or Slash damage and lasts for 80 attacks taken of that specific damage type.
+His service provides up to 50% damage resistance for Crush, Puncture, or Slash damage and lasts for 105 attacks taken of that specific damage type.
 
 You can only have one type of protection applied to your armor at a time.
 
