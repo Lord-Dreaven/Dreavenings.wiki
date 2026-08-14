@@ -94,9 +94,9 @@ Here are all of the options.
 
 Using Armored Evasion as an example:
 
-whisper Dreaven add evasion
+**whisper Dreaven add evasion**
 
-whisper Dreaven remove evasion
+**whisper Dreaven remove evasion**
 
 Armor Support: support
 
