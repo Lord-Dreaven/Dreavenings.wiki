@@ -16,7 +16,7 @@ That's it! Dreaven will remember you want Bless (304) until you decide to change
 
 Be sure you have your weapon in your right hand BEFORE the spells start flying.
 
-Fulvus first cast 1604 at your weapon to increase the number of swings your bless will last for, and Kholac will then cast 304 to bless your weapon.
+Fulvus first casts 1604 at your weapon to increase the number of swings your bless will last for, and Kholac will then cast 304 to bless your weapon.
 
 Kholac will then WHISPER to you letting you know your first weapon has been blessed. If you want another weapon blessed then be sure to stow your currently blessed weapon and put your other weapon in your right hand. You will have about a minute to complete this step before the next 1604/304 is cast at you.
 
