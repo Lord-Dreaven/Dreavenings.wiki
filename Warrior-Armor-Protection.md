@@ -2,9 +2,9 @@ Iteno provides Warrior Armor Protection at Dreavenings.
 
 His service provides up to 50% damage resistance for Crush, Puncture, or Slash damage and lasts for 80 attacks taken of that specific damage type.
 
-You can only have one type of protection on applied to your armor at a time.
+You can only have one type of protection applied to your armor at a time.
 
-Iteno does NOT remove old fittings. You must find another warrior to take your old fittings off or wait until they fall off via taking damage.
+Iteno does NOT remove old fittings. You must find another warrior to take your old fittings off or wait until they fall off via taking damage. He also only applies fittings to torso armor.
 
 Here is how to receive the type of protection you want for your type of armor. Be sure to read this carefully because Iteno doesn't give refunds.
 
