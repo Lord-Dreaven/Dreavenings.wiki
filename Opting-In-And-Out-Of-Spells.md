@@ -75,33 +75,3 @@ Mass Elemental Defense (419)
 Natural Colors (601)
 
 Mass Blur (911)
-
-----
-
-Armor Options
-
-By default you are Opted In for Armor Support.
-
-You can only have one Armor Option applied to your armor, so there is no need to remove your old armor option (unless you want no armor option at all), you just need to add your new armor option.
-
-Here are all of the options.
-
-Using Armored Evasion as an example:
-
-**whisper Dreaven add evasion**
-
-**whisper Dreaven remove evasion**
-
-Armor Support: support
-
-Armored Evasion: evasion
-
-Armored Stealth: stealth
-
-Armored Fluidity: fluid
-
-Armored Casting: casting
-
-Armor Reinforcement: reinforcement
-
-Armor Blessing: blessing
