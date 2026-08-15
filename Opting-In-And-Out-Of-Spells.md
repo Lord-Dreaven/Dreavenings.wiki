@@ -5,12 +5,6 @@ whisper Dreaven add 101
 
 whisper Dreaven remove 101
 
-Same goes for which Armor Option you want. Using Armored Evasion as an example:
-
-whisper Dreaven add evasion
-
-whisper Dreaven remove evasion
-
 To see which spells you are currently Opted In and Out of:
 
 whisper Dreaven list
